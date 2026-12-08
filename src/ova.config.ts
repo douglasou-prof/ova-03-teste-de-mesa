@@ -38,7 +38,7 @@ export const ovaConfig: OvaConfig = {
     "Prever a saída de um programa sem executá-lo no computador.",
     "Identificar erros de atribuição e de atualização de variáveis.",
   ],
-  publico: 'Estudantes de 14 a 17 anos (Ensino Médio Técnico)',
+  publico: 'Estudantes dos cursos de informática',
   categoria: 'Produção Didático-Tecnológica / Objeto Virtual de Aprendizagem (OVA)',
   autor: {
     nome: "Douglas Barbosa Sousa",
